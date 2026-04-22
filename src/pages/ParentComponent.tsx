@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChildComponent } from './childComponent';
+import { ChildComponent } from './ChildComponent';
 
 export const ParentComponent = () => {
   console.log('parent render');
