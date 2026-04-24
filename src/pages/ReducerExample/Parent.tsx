@@ -1,6 +1,6 @@
 import { useEffect, useReducer } from 'react';
-import { Checkout } from './checkout';
-import { Summary } from './summary';
+import { Summary } from './Summary';
+import { Checkout } from './Checkout';
 
 type State = {
   count: number;

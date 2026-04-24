@@ -1,8 +1,9 @@
 import './App.css';
+import { Context } from './pages/ContextExample/context';
 // import { HookOrder } from './pages/HookOrder';
 // import { NormalVariable } from './pages/NormalVariable';
 // import { ParentComponent } from './pages/ParentComponent';
-import { Parent } from './pages/ReducerExample/Parent';
+// import { Parent } from './pages/ReducerExample/Parent';
 
 function App() {
   return (
@@ -11,7 +12,8 @@ function App() {
       {/* <ParentComponent />
       <NormalVariable />
       <HookOrder /> */}
-      <Parent />
+      {/* <Parent /> */}
+      <Context />
     </div>
   );
 }
