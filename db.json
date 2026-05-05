@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "id": 1, "name": "Aarav Sharma" },
+    { "id": 2, "name": "Sita Rai" },
+    { "id": 3, "name": "Rohan Patel" }
+  ],
+  "posts": [
+    { "id": 1, "title": "React Hooks Basics" },
+    { "id": 2, "title": "Custom Hooks in Depth" },
+    { "id": 3, "title": "Why React is powerful" }
+  ]
+}

@@ -1,6 +1,8 @@
 import './App.css';
-import { Context } from './pages/ContextExample/context';
-// import { HookOrder } from './pages/HookOrder';
+// import { Posts } from './components/Posts';
+// import { Users } from './components/Users';
+// import SimpleHookOrder from './pages/HookOrder';
+// import { Context } from './pages/ContextExample/context';
 // import { NormalVariable } from './pages/NormalVariable';
 // import { ParentComponent } from './pages/ParentComponent';
 // import { Parent } from './pages/ReducerExample/Parent';
@@ -8,12 +10,15 @@ import { Context } from './pages/ContextExample/context';
 function App() {
   return (
     <div>
-      {/* <h2>App Component</h2> */}
+      <h2>App Component</h2>
+      {/* <SimpleHookOrder /> */}
+
       {/* <ParentComponent />
-      <NormalVariable />
-      <HookOrder /> */}
-      {/* <Parent /> */}
-      <Context />
+      <NormalVariable /> */}
+      {/* <Parent />
+      <Context /> */}
+      {/* <Posts></Posts>
+      <Users></Users> */}
     </div>
   );
 }
